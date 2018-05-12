@@ -7,4 +7,4 @@
 
 ## Piedra filosofal
 * Primer paso
-  - [Cocción uniforme de mercurio](https://github.com/ObjetosInteractivosCENTRO/MD0537-CinemaExpandidoWeb/wiki/Piedra_P1)
+  - [Cocción uniforme de mercurio](https://github.com/santuario/Newton_Filosofal/wiki/Cocción-uniforme)
